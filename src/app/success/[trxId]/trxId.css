@@ -1,0 +1,135 @@
+.success_box {
+  /* display: inline-flex; */
+  /* padding: 0px 383px 76px 0px; */
+  align-items: center;
+  border-radius: var(--Radius-Rounded-Extra-Large, 12px);
+  border: 1px solid var(--Border, #e4e4e7);
+  background: var(--Card, #fff);
+  width: 540px;
+  /* Shadow */
+  box-shadow:
+    0px 1px 2px -1px rgba(0, 0, 0, 0.1),
+    0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+}
+.Payment_Success_Txt {
+  color: #1e96fc;
+  text-align: center;
+  align-items: center;
+  font-family: 'Sharp Sans';
+  font-size: 33.308px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 46.631px; /* 140% */
+}
+.success_txt_2 {
+  color: rgba(52, 52, 52, 0.72);
+  text-align: center;
+  font-family: 'Sharp Sans';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 36.639px; /* 228.991% */
+}
+.policy_no {
+  color: #707070;
+  font-family: Arboria-Book;
+  font-size: 21.65px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 29.977px; /* 138.462% */
+}
+.policy_no_left_text {
+  color: #1e96fc;
+  text-align: center;
+  font-family: 'Sharp Sans';
+  font-size: 21.65px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 29.977px; /* 138.462% */
+}
+
+.second_success_box {
+  left: 525px;
+  width: 220px;
+  height: 400px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  border: 1px solid #a8a8a8;
+  background: rgba(241, 241, 241, 0.5);
+}
+.download_file {
+  z-index: 100;
+
+  color: #1e96fc;
+  text-align: left;
+  font-family: Outfit;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 39.969px; /* 199.847% */
+}
+.invoice_btn {
+  z-index: 100;
+
+  height: 30px;
+  /* padding: 11.323px 36.97px 11.323px 12px; */
+  justify-content: center;
+  align-items: center;
+  gap: 17px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  background: #1e96fc;
+}
+.invoice_txt {
+  color: #fff;
+  text-align: center;
+  font-family: 'Arboria-Medium', ;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 39.969px; /* 333.078% */
+}
+
+/* @media (max-width: 1230px) {
+    .second_success_box {
+        width: 170px;
+        left: 450px;
+      }
+      .success_box {
+
+        width: 455px;
+        
+      }
+} */
+@media (max-width: 1024px) {
+  .second_success_box {
+    width: 100%;
+    height: 150px !important;
+    left: 0px;
+    bottom: -200px;
+  }
+}
+@media (max-width: 768px) {
+  .success_box {
+    width: 459px;
+  }
+  .second_success_box {
+    width: 92%;
+    bottom: -170px;
+    left: 20px;
+  }
+  .sucess_box_whole {
+    padding: 20px;
+  }
+}
+@media (max-width: 468px) {
+  .success_box {
+    width: 350px;
+  }
+  .policy_no {
+    font-size: 16.65px;
+  }
+  .policy_no_left_text {
+    font-size: 16.65px;
+  }
+}

@@ -1,0 +1,13 @@
+{
+    "trailingComma": "all",
+    "bracketSpacing": true,
+    "insertPragma": false,
+    "tabWidth": 4,
+    "semi": true,
+    "singleQuote": true,
+    "jsxSingleQuote": true,
+    "printWidth": 80,
+    "bracketSameLine": true,
+    "useTabs": false
+  }
+  

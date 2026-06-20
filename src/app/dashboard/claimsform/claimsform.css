@@ -1,0 +1,73 @@
+.claimsfor_txt_4353 {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #003780;
+}
+
+.id_number_4353 .ant-select-single{
+height: 39px !important;
+}
+
+
+.claim_frm_txt_1_34573 {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 9px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #003780;
+}
+.claim_frm_pdf_btn_1_34534 {
+    /* width: 230; */
+    height: 35px;
+    top: 1901px;
+    left: 3975px;
+    border-radius: 5px;
+    background-color: #13519c;
+    /* display: flex;
+align-items: center;
+justify-items: center; */
+    color: #ffffff !important;
+}
+.EnglishKhmerChinese  {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: 0%;
+}
+.upload_box_327847523 {
+    border-radius: 8px;
+    border: 1px dashed #2983d3b2;
+}
+
+.by_submitting_the_form_43533 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #8a8a8a;
+}
+.by_submitting_the_form_43533 span {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    color: #2983d3b2;
+    cursor: pointer;
+}
+/* Inside your CSS */
+.ant-select-selector {
+    border: 2px solid #d9e1e7 !important;
+    border-radius: 6px !important;
+    padding: 4px 2px;
+  }
+  

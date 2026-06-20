@@ -1,0 +1,149 @@
+.quotenumber_box_3422 {
+    position: relative;
+    border-radius: 8px 8px 0px 0px;
+    padding: 1rem; /* Apply the desired radius here */
+    overflow: hidden; /* Ensures inner content is clipped */
+    /* Remove the direct border-image here */
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    border-color: #003780 !important;
+}
+.quotenumber_box_3422_bg {
+    background: linear-gradient(
+        180deg,
+        rgba(0, 55, 128, 0.1) 0%,
+        rgba(0, 55, 128, 0) 100%
+    );
+}
+.Policyinfo_35434533 {
+    font-family: Arboria;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 126%;
+    letter-spacing: 0%;
+    color: #323232;
+}
+.verticle_devider_3399 {
+    height: 509px;
+    width: 1px;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0) 0%,
+        #003780 100%
+    );
+}
+.document_txt{
+    font-family: Arboria;
+font-weight: 500;
+font-size: 12px;
+line-height: 34px;
+letter-spacing: 0%;
+color: #003780;
+padding-right: 10px;
+}
+.policy_details_txt_000999 {
+    font-family: Arboria;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 34px;
+    letter-spacing: 0%;
+    color: #003780;
+    overflow-wrap: break-word !important;
+    white-space: normal !important;
+}
+.policy_details_sub_txt_000999 {
+    font-family: Arboria;
+    font-weight: 500;
+    font-size: 14px;
+    /* line-height: 0%;
+    letter-spacing: 0%; */
+    color: #7b7b7b;
+}
+
+.quotenumber_box_3422::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 1px solid transparent;
+    border-top: none;
+    border-image: linear-gradient(
+            180deg,
+            #003780 0%,
+            rgba(255, 255, 255, 0) 100%
+        )
+        1;
+    pointer-events: none; /* Ensures it doesn't interfere with interactions */
+    border-radius: inherit; /* Inherit the parent element's rounded corners */
+}
+.quote_number_34345 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #003780;
+}
+.issue_Data_34345 {
+    color: #003780;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.policy_status_4555 {
+    position: relative;
+    border-radius: 8px 8px 0px 0px;
+    padding: 1rem;
+    overflow: hidden;
+    
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    border-color: #7f7f7f !important;
+    background: #ffffff;
+}
+
+.policy_status_4555::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 1px solid transparent;
+    border-top: none;
+    border-image: linear-gradient(
+            180deg,
+            #7f7f7f 0%,
+            rgba(255, 255, 255, 255) 100%
+        )
+        1;
+    pointer-events: none; /* Ensures it doesn't interfere with interactions */
+    border-radius: inherit; /* Inherit the parent element's rounded corners */
+}
+.poli_box_34534 {
+    width: 107;
+    height: 25;
+    top: 83px;
+    left: 1241px;
+    opacity: 0.3;
+    border-radius: 5px;
+    background: #7f7f7f6f;
+}
+.pending_txt_345345 {
+    font-family: Arboria;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #505050;
+}
